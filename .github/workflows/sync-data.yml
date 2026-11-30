@@ -1,0 +1,43 @@
+name: Data overnemen van woningverzilveraar.nl
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # dagelijks 05:17 UTC (06:17 of 07:17 Nederlandse tijd)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Data overnemen
+        run: |
+          python3 tools/sync_data.py | tee sync.log
+          if grep -q 'WAARSCHUWING' sync.log; then
+            echo "::warning::De vaste tabel bovenaan klopt niet meer met de data. Pas die met de hand aan."
+          fi
+      - name: Controleren dat de data geldige JSON is
+        run: |
+          python3 -c "
+          import re,json,pathlib
+          s=pathlib.Path('index.html').read_text()
+          for m in re.finditer(r'<script[^>]*type=\"application/(?:ld\+)?json\"[^>]*>(.*?)</script>',s,re.S): json.loads(m.group(1))
+          print('JSON ok')"
+      - name: Commit als er iets is veranderd
+        run: |
+          if git diff --quiet; then echo "Geen wijzigingen."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html llms.txt
+          git commit -m "Data overgenomen van woningverzilveraar.nl"
+          git push
