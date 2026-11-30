@@ -35,4 +35,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://jeroen-o.github.io/levenslangrente.nl/sitemap.xml
+Sitemap: https://levenslangrente.nl/sitemap.xml

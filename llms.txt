@@ -3,7 +3,7 @@
 > Overzicht van alle hypotheken in Nederland waarmee senioren overwaarde uit hun koopwoning kunnen opnemen zonder te verhuizen. Onderdeel van het NVHP-thema Verzilveren. Peildatum 26 november 2026. Informatie, geen advies; de offerte en de voorwaarden van de aanbieder zijn leidend.
 
 ## Pagina's
-- [Vergelijkingstool](https://jeroen-o.github.io/levenslangrente.nl/): filters, vergelijking naast elkaar en veelgestelde vragen
+- [Vergelijkingstool](https://levenslangrente.nl/): filters, vergelijking naast elkaar en veelgestelde vragen
 - [NVHP-thema Verzilveren](https://www.hypothecairplanner.nl/themas/verzilveren-overwaarde-opnemen)
 - [Zoek een Erkend Hypothecair Planner](https://www.hypothecairplanner.nl/zoek-een-hypotheekadviseur-voor-het-beste-advies)
 - [Kassa (BNNVARA) op NPO Start, fragment vanaf minuut 34 over alternatieve constructies om overwaarde te verzilveren (sale-and-leaseback, erfpacht, viager)](https://npo.nl/start/video/kassa_787)
