@@ -794,7 +794,20 @@ footer .foot-col a:hover{color:#FFCD00}
 .lgrij{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 /* productnamen vet */
 .rij .sub,#matrix .kp,.aflnaam small,.aanb small{font-weight:700!important;color:var(--navy)!important}
-.rij .sub{font-size:1.05rem}.lgrij h3{margin:0}
+.rij .sub{font-size:1.05rem}
+/* vergelijking: lichte kolomkoppen met groot logo */
+#matrix th.kol,#matrix th.kol.gA,#matrix th.kol.gB,#matrix th.kol.uit{background:#fff!important;color:var(--navy)!important;border-top:5px solid #FFCD00!important;border-left:1px solid var(--line)!important;border-bottom:2px solid var(--navy)!important;padding:12px 14px 14px!important;vertical-align:top}
+#matrix th.kol.gB{border-top-color:#1D2632!important}
+#matrix th.kol .kolx button,#matrix th.kol .band button{color:var(--navy)!important;font-size:20px}
+#matrix th.kol .kolx button:hover{background:#EEF2F7}
+#matrix th.kol .lgchip{background:none;padding:0;margin:4px 0 12px;display:flex;align-items:center;height:52px}
+#matrix th.kol .lgkop{height:auto;max-height:52px;max-width:min(200px,100%);width:auto;object-position:left center}
+#matrix th.kol .lgchip{padding-right:26px;max-width:100%}
+@media(max-width:700px){#matrix th.kol .lgchip{height:36px;margin:2px 0 10px}#matrix th.kol .lgkop{max-height:36px}#matrix th.kol .kp{font-size:13px!important}}
+#matrix th.kol .kp{color:var(--navy)!important;font-size:14.5px!important;font-weight:700!important;line-height:1.35;margin:0}
+#matrix th.kol .kn{color:var(--navy)!important}
+#matrix th.kol .uitkop{color:var(--navy)!important;border-color:var(--navy)!important}
+#matrix th.hoek,#matrix th.eerste{background:#fff!important;color:var(--navy)!important;border-top:5px solid #FFCD00!important;border-bottom:2px solid var(--navy)!important}.lgrij h3{margin:0}
 .lgkaart{height:32px;max-width:130px;margin:0}
 .lgchip{background:#fff;padding:6px 8px;margin:0 auto 8px;display:inline-block}
 .lgkop{height:22px;max-width:130px;object-position:center}
