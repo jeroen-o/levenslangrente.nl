@@ -764,6 +764,19 @@ footer .foot-col a:hover{color:#FFCD00}
 .llr-knop.geel:hover{background:#E6B900}
 .bron{font-size:.84rem;color:var(--ink-soft);margin-top:10px}
 .blinqxlogo{height:34px;width:auto;display:block}
+/* filters boven de blokken */
+.aanbodgrid{grid-template-columns:1fr!important}
+.fkolom{align-self:auto}
+.facetten{position:static!important;top:auto!important;max-height:none!important;overflow:visible!important}
+@media(min-width:901px){
+.facetten{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));column-gap:28px;row-gap:0;padding:18px 22px!important}
+.facetten .facet{border-top:0;border-bottom:1px solid var(--line-soft);padding:12px 0}
+.facetten .facet:first-child{padding-top:12px}
+.facetten>:not(.facet){grid-column:1/-1}
+#facetten>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));column-gap:28px}
+#facetten .facet{border-top:0;border-bottom:1px solid var(--line-soft);padding:12px 0}
+#facetten>div>:not(.facet){grid-column:1/-1}}
+@media(max-width:900px){.facetten.open{display:grid!important;grid-template-columns:1fr}}
 .kassablok{display:grid!important;grid-template-columns:1fr;gap:18px;align-items:start}
 @media(min-width:860px){.kassablok{grid-template-columns:1.3fr 1fr}}
 .kassatekst p{margin:0 0 10px}
