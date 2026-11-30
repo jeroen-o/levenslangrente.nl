@@ -775,11 +775,28 @@ footer .foot-col a:hover{color:#FFCD00}
 .kassasectie .kassablok{padding:24px!important;border-left:6px solid #FFCD00!important;margin-top:0}
 .ytbij{margin:8px 0 0;font-size:.92rem}.ytbij small{color:var(--ink-soft)}
 .lglogo{display:block;width:auto;max-width:180px;object-fit:contain;object-position:left center}
-.lgkaart{height:34px;margin:0 0 10px}
+.lgrij{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.lgrij h3{margin:0}
+.lgkaart{height:32px;max-width:130px;margin:0}
 .lgchip{background:#fff;padding:6px 8px;margin:0 auto 8px;display:inline-block}
 .lgkop{height:22px;max-width:130px;object-position:center}
-.lgafl{height:22px;max-width:120px;margin:0 0 6px}
-.aanbtab .lglogo{height:24px;max-width:110px;margin-bottom:4px}
+.lgafl{height:20px;max-width:80px;margin:0}.aflnaam .lgrij{gap:8px;margin-bottom:2px;flex-wrap:nowrap}.aflnaam .lgrij span{min-width:0;overflow-wrap:anywhere}.aflnaam .lgafl{max-width:64px;flex:none}
+.aanbtab{min-width:0!important;table-layout:auto!important;width:100%;border-collapse:collapse!important;font-size:.95rem!important;background:#fff}
+.aanbtab th:nth-child(2),.aanbtab td:nth-child(2){white-space:nowrap}
+.aanb{display:flex;align-items:center;gap:14px}
+.aanblogo{flex:none;width:96px;height:40px;display:flex;align-items:center;justify-content:flex-start}
+.aanblogo img{max-width:96px;max-height:40px;width:auto;height:auto;display:block}
+.aanb small{display:block;color:var(--ink-soft);font-size:.88rem}
+@media(max-width:699px){
+.aanbtab thead{display:none}
+.aanbtab,.aanbtab tbody,.aanbtab tr,.aanbtab td{display:block;width:100%}
+.aanbtab tr{border:1px solid var(--line);margin-bottom:12px;background:#fff}
+.aanbtab tbody tr:nth-child(even) td{background:#fff}
+.aanbtab td{border-bottom:0;padding:6px 14px;display:grid;grid-template-columns:96px 1fr;gap:10px}
+.aanbtab td::before{content:attr(data-l);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-soft)}
+.aanbtab td:first-child{display:block;padding:14px;border-bottom:1px solid var(--line-soft)}
+.aanbtab td:first-child::before{content:none}
+.aanbtab td:last-child{padding-bottom:14px}
+.aanbtab th:nth-child(2),.aanbtab td:nth-child(2){white-space:normal}}
 
 /*SEO:CSS*/
 
@@ -3431,14 +3448,14 @@ select{max-width:100%}
     </div>
 
     <h3 style="margin-top:40px">Aanbieders met een levenslang vaste rente</h3>
-    <div class="tabscroll">
+    <div class="aanbwrap">
     <table class="aanbtab">
       <thead><tr><th>Aanbieder en product</th><th>Rente</th><th>Vanaf</th><th>Maximaal</th></tr></thead>
       <tbody>
-        <tr><td><img class="lglogo" src="assets/logos/a-s-r.png" alt="" loading="lazy"><b>a.s.r.</b> · Levensrente hypotheek</td><td>Betalen</td><td>AOW-leeftijd</td><td>50% van de marktwaarde, tot € 500.000</td></tr>
-        <tr><td><img class="lglogo" src="assets/logos/munt-hypotheken.png" alt="" loading="lazy"><b>MUNT Hypotheken</b> · Levenslang Zeker Hypotheek</td><td>Betalen</td><td>AOW-leeftijd</td><td>70% van de marktwaarde (50% aflossingsvrij), tot € 1.350.000</td></tr>
-        <tr><td><img class="lglogo" src="assets/logos/vandaag-hypotheken.png" alt="" loading="lazy"><b>Vandaag Hypotheken</b> · Vandaag Hypotheek</td><td>Betalen</td><td>57 jaar</td><td>65% van de marktwaarde, tot € 750.000</td></tr>
-        <tr><td><img class="lglogo" src="assets/logos/onderlinge-nederland.png" alt="" loading="lazy"><b>Onderlinge Nederland</b> · ZilverHuis Hypotheek</td><td>Bijschrijven</td><td>72 jaar (68 bij één eigenaar)</td><td>60% van de marktwaarde, tot € 250.000</td></tr>
+        <tr><td data-l="Aanbieder"><div class="aanb"><span class="aanblogo"><img src="assets/logos/a-s-r.png" alt="" loading="lazy"></span><span><b>a.s.r.</b><small>Levensrente hypotheek</small></span></div></td><td data-l="Rente">Betalen</td><td data-l="Vanaf">AOW-leeftijd</td><td data-l="Maximaal">50% van de marktwaarde, tot €&nbsp;500.000</td></tr>
+        <tr><td data-l="Aanbieder"><div class="aanb"><span class="aanblogo"><img src="assets/logos/munt-hypotheken.png" alt="" loading="lazy"></span><span><b>MUNT Hypotheken</b><small>Levenslang Zeker Hypotheek</small></span></div></td><td data-l="Rente">Betalen</td><td data-l="Vanaf">AOW-leeftijd</td><td data-l="Maximaal">70% van de marktwaarde (50% aflossingsvrij), tot €&nbsp;1.350.000</td></tr>
+        <tr><td data-l="Aanbieder"><div class="aanb"><span class="aanblogo"><img src="assets/logos/vandaag-hypotheken.png" alt="" loading="lazy"></span><span><b>Vandaag Hypotheken</b><small>Vandaag Hypotheek</small></span></div></td><td data-l="Rente">Betalen</td><td data-l="Vanaf">57 jaar</td><td data-l="Maximaal">65% van de marktwaarde, tot €&nbsp;750.000</td></tr>
+        <tr><td data-l="Aanbieder"><div class="aanb"><span class="aanblogo"><img src="assets/logos/onderlinge-nederland.png" alt="" loading="lazy"></span><span><b>Onderlinge Nederland</b><small>ZilverHuis Hypotheek</small></span></div></td><td data-l="Rente">Bijschrijven</td><td data-l="Vanaf">72 jaar (68 bij één eigenaar)</td><td data-l="Maximaal">60% van de marktwaarde, tot €&nbsp;250.000</td></tr>
       </tbody>
     </table>
     </div>
@@ -3690,7 +3707,7 @@ function lgImg(naam,cls){var u=LOGOS[naam];if(!u)return null;var i=document.crea
     if(!lijst.length){box.appendChild(el('div','leeg2',(PUB?'Geen hypotheek':'Geen propositie')+' voldoet aan deze combinatie van filters. Zet een optie weer aan.'));return}
     var NAAM={past:'Past op de klantgegevens',letop:'Past, met aandachtspunten',af:'Valt af op klantgegevens'};
     lijst.forEach(function(x){var p=x.p,u=x.u,f=p.facet||{};var r=el('div','rij '+p.cat+(p.status==='gestopt'?' uit':'')+(u?' t-'+u.status:''));
-      var c1=el('div');var lg1=lgImg(p.aanbieder,'lgkaart');if(lg1)c1.appendChild(lg1);c1.appendChild(el('h3',null,p.aanbieder));c1.appendChild(el('div','sub',p.product));var pl=el('div','pillen');pl.appendChild(el('span','pil '+(p.status==='gestopt'?'gestopt':'actief'),p.status==='gestopt'?'Alleen voor bestaande klanten':(p.verwacht?'Nog niet verkrijgbaar':'Voor nieuwe en bestaande klanten')));pl.appendChild(el('span','grp '+p.cat,'Rente '+rentevorm(p).toLowerCase()));if(p.voorbehoud&&!p.verwacht)pl.appendChild(el('span','pil verifieren','Onder voorbehoud'));c1.appendChild(pl);if(p.gewijzigd)c1.appendChild(el('div','gewijzigd','Laatst aangepast: '+p.gewijzigd));if(u)c1.appendChild(el('div','uitslag '+u.status,NAAM[u.status]));r.appendChild(c1);
+      var c1=el('div');var lg1=lgImg(p.aanbieder,'lgkaart');if(lg1){var hk=el('div','lgrij');hk.appendChild(lg1);hk.appendChild(el('h3',null,p.aanbieder));c1.appendChild(hk)}else c1.appendChild(el('h3',null,p.aanbieder));c1.appendChild(el('div','sub',p.product));var pl=el('div','pillen');pl.appendChild(el('span','pil '+(p.status==='gestopt'?'gestopt':'actief'),p.status==='gestopt'?'Alleen voor bestaande klanten':(p.verwacht?'Nog niet verkrijgbaar':'Voor nieuwe en bestaande klanten')));pl.appendChild(el('span','grp '+p.cat,'Rente '+rentevorm(p).toLowerCase()));if(p.voorbehoud&&!p.verwacht)pl.appendChild(el('span','pil verifieren','Onder voorbehoud'));c1.appendChild(pl);if(p.gewijzigd)c1.appendChild(el('div','gewijzigd','Laatst aangepast: '+p.gewijzigd));if(u)c1.appendChild(el('div','uitslag '+u.status,NAAM[u.status]));r.appendChild(c1);
       var c2=el('div','feiten');[['Min. leeftijd',p.minLeeftijd],['Bestaande hypotheek',p.rangToel],['Maximale hypotheek op basis van marktwaarde',p.maxLtv],['Max. hypotheekbedrag',p.maxBedrag],['Geld vrij',p.opname],['Rentevastperiode',p.rentevast],['Aflosvorm',p.aflosvorm],['Verhuisregeling',p.verhuis]].forEach(function(v){var d=el('div');d.appendChild(el('b',null,v[0]));d.appendChild(document.createTextNode(v[1]||''));c2.appendChild(d)});r.appendChild(c2);
       var c3=el('div','acties');if(p.status==='gestopt')c3.appendChild(el('div',null,p.gestoptSinds||'Niet meer verkrijgbaar'));if(p.website)c3.appendChild(link(p.website,'Website product'));if(p.websiteAdv)c3.appendChild(link(p.websiteAdv,'Website voor adviseurs'));if(p.tool)c3.appendChild(link(p.tool,'Rekentool consument'));if(p.toolAdv)c3.appendChild(link(p.toolAdv,'Rekentool adviseur'));var vl=el('label','vglkies'),vc=el('input');vc.type='checkbox';vc.checked=VGL.indexOf(p.id)>=0;vc.disabled=!vc.checked&&VGL.length>=3;if(vc.disabled){vl.classList.add('vol');vl.title='Maximaal drie tegelijk. Haal er eerst een weg.'}vc.onchange=function(){kies(p.id,vc.checked)};vl.appendChild(vc);vl.appendChild(document.createTextNode(' Vergelijk'));c3.appendChild(vl);r.appendChild(c3);
       if(u&&u.gv){var g=el('div','gv');g.appendChild(el('h4',null,'Geld vrij: berekening'));var tb=el('table');u.gv.forEach(function(x){var tr=el('tr',x[0]==='K'?'kop':'');if(x[0]==='K'){var c=el('td',null,x[1]);c.colSpan=2;c.style.fontWeight='700';c.style.textAlign='left';tr.appendChild(c)}else{tr.appendChild(el('td',null,x[0]));tr.appendChild(el('td',null,x[1]))}tb.appendChild(tr)});g.appendChild(tb);if(u.noot)g.appendChild(el('div','noot',u.noot));r.appendChild(g)}
@@ -3943,7 +3960,7 @@ function lgImg(naam,cls){var u=LOGOS[naam];if(!u)return null;var i=document.crea
     var rijen=A.rijen.filter(function(r){return aflpast(r)});$('#aflaantal').textContent=rijen.length+' van '+A.rijen.length+' geldverstrekkers';
     if(!rijen.length){t.appendChild(el('div','leeg2','Geen geldverstrekker voldoet aan deze combinatie van filters. Zet een optie weer aan.'));return}
     var h=el('div','aflrij aflkopr');h.setAttribute('role','row');K.forEach(function(k){var c=el('div',null,k);c.setAttribute('role','columnheader');h.appendChild(c)});t.appendChild(h);
-    rijen.forEach(function(r){var d=el('div','aflrij');d.setAttribute('role','row');[r.naam].concat(r.cellen).forEach(function(v,i){var c=el('div',i===0?'aflnaam':null);c.setAttribute('role',i===0?'rowheader':'cell');c.setAttribute('data-l',K[i]);if(i===0){var lg3=lgImg(v,'lgafl');if(lg3)c.appendChild(lg3)}c.appendChild(el('span',null,v));if(i===0&&r.sub)c.appendChild(el('small',null,r.sub));d.appendChild(c)});
+    rijen.forEach(function(r){var d=el('div','aflrij');d.setAttribute('role','row');[r.naam].concat(r.cellen).forEach(function(v,i){var c=el('div',i===0?'aflnaam':null);c.setAttribute('role',i===0?'rowheader':'cell');c.setAttribute('data-l',K[i]);if(i===0){var lg3=lgImg(v,'lgafl');if(lg3){var hr=el('div','lgrij');hr.appendChild(lg3);hr.appendChild(el('span',null,v));c.appendChild(hr)}else c.appendChild(el('span',null,v))}else c.appendChild(el('span',null,v));if(i===0&&r.sub)c.appendChild(el('small',null,r.sub));d.appendChild(c)});
       var b=el('div','aflbron');b.setAttribute('role','cell');b.setAttribute('data-l',K[K.length-1]);var w=el('span');w.appendChild(el('span','aflctl',r.controle));(r.bronnen||[]).forEach(function(x,i){w.appendChild(document.createTextNode(i?'; ':' '));if(x.u)w.appendChild(link(x.u,x.t));else w.appendChild(document.createTextNode(x.t))});b.appendChild(w);d.appendChild(b);t.appendChild(d)})}
   function aflgrens(){var A=D.aflossingsvrij,sec=$('#aflgrens');if(!sec)return;sec.hidden=!A;if(!A)return;$('#aflkop').textContent=A.titel;$('#aflintro').textContent=A.intro;$('#aflnoot').textContent=A.noot||'';
     if(!AFS){AFS={};A.filters.forEach(function(f){AFS[f[0]]={}});$('#aflreset').onclick=function(){A.filters.forEach(function(f){AFS[f[0]]={}});aflfilters();afllijst()};$('#aflftoggle').onclick=function(){var o=$('#aflfacetten').classList.toggle('open');this.textContent=o?'Filters verbergen':'Filters tonen';this.setAttribute('aria-expanded',o?'true':'false')}}
