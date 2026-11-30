@@ -764,6 +764,21 @@ footer .foot-col a:hover{color:#FFCD00}
 .llr-knop.geel:hover{background:#E6B900}
 .bron{font-size:.84rem;color:var(--ink-soft);margin-top:10px}
 .blinqxlogo{height:34px;width:auto;display:block}
+.kassablok{display:grid!important;grid-template-columns:1fr;gap:18px;align-items:start}
+@media(min-width:860px){.kassablok{grid-template-columns:1.3fr 1fr}}
+.kassatekst p{margin:0 0 10px}
+.ytknop{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#000;cursor:pointer;overflow:hidden;border-radius:0}
+.ytknop img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.ytknop:hover img{transform:scale(1.03)}
+.ytplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.ytframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.ytbij{margin:8px 0 0;font-size:.92rem}.ytbij small{color:var(--ink-soft)}
+.lglogo{display:block;width:auto;max-width:180px;object-fit:contain;object-position:left center}
+.lgkaart{height:34px;margin:0 0 10px}
+.lgchip{background:#fff;padding:6px 8px;margin:0 auto 8px;display:inline-block}
+.lgkop{height:22px;max-width:130px;object-position:center}
+.lgafl{height:22px;max-width:120px;margin:0 0 6px}
+.aanbtab .lglogo{height:24px;max-width:110px;margin-bottom:4px}
 
 /*SEO:CSS*/
 
@@ -3362,9 +3377,19 @@ select{max-width:100%}
 <!--/SEO:ADVIES-->
 <!--SEO:KASSA-->
 <aside class="kassablok" aria-label="Kassa-uitzending">
-  <p><b>Heb je dit gezien?</b> Kassa (BNNVARA) en Het Financieele Dagblad besteedden aandacht aan andere manieren om overwaarde te verzilveren, zoals sale-and-leaseback, erfpacht en viager. Die kunnen aantrekkelijk lijken, maar brengen financiële, juridische en fiscale risico's mee. Ze vallen niet altijd onder financieel toezicht, waardoor je minder wettelijke bescherming kunt hebben. De AFM onderzoekt deze groeiende markt. Het Kassa-fragment begint op minuut 34.</p>
-  <a class="kassalink" href="https://npo.nl/start/video/kassa_787" target="_blank" rel="noopener">Bekijk Kassa op NPO Start (vanaf 34:00)</a>
+  <div class="kassatekst">
+  <p><b>Heb je dit gezien?</b> Kassa (BNNVARA) en Het Financieele Dagblad besteedden aandacht aan andere manieren om overwaarde te verzilveren, zoals sale-and-leaseback, erfpacht en viager. Die kunnen aantrekkelijk lijken, maar brengen financiële, juridische en fiscale risico's mee. Ze vallen niet altijd onder financieel toezicht, waardoor je minder wettelijke bescherming kunt hebben. De AFM onderzoekt deze groeiende markt.</p>
+  <a class="kassalink" href="https://npo.nl/start/video/kassa_787" target="_blank" rel="noopener">Hele uitzending op NPO Start (vanaf 34:00)</a>
+  </div>
+  <div class="kassavideo">
+    <button type="button" class="ytknop" data-yt="dtuZ4F1b3BY" aria-label="Video afspelen: Geld uit je stenen halen: de opties en valkuilen | Kassa">
+      <img src="assets/kassa-thumb.jpg" alt="" width="480" height="360" loading="lazy">
+      <span class="ytplay" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#1D2632"/><path d="M27 34V14l18 10z" fill="#FFCD00"/></svg></span>
+    </button>
+    <p class="ytbij"><b>Geld uit je stenen halen: de opties en valkuilen</b> · Kassa<br><small>De video laadt via YouTube zodra je op afspelen klikt.</small></p>
+  </div>
 </aside>
+<script>document.addEventListener('click',function(e){var k=e.target.closest('.ytknop');if(!k)return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+k.dataset.yt+'?autoplay=1&rel=0';f.title='Geld uit je stenen halen: de opties en valkuilen | Kassa';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.className='ytframe';k.replaceWith(f)});</script>
 <!--/SEO:KASSA-->
 </div></header>
 
@@ -3425,10 +3450,10 @@ select{max-width:100%}
     <table class="aanbtab">
       <thead><tr><th>Aanbieder en product</th><th>Rente</th><th>Vanaf</th><th>Maximaal</th></tr></thead>
       <tbody>
-        <tr><td><b>a.s.r.</b> · Levensrente hypotheek</td><td>Betalen</td><td>AOW-leeftijd</td><td>50% van de marktwaarde, tot € 500.000</td></tr>
-        <tr><td><b>MUNT Hypotheken</b> · Levenslang Zeker Hypotheek</td><td>Betalen</td><td>AOW-leeftijd</td><td>70% van de marktwaarde (50% aflossingsvrij), tot € 1.350.000</td></tr>
-        <tr><td><b>Vandaag Hypotheken</b> · Vandaag Hypotheek</td><td>Betalen</td><td>57 jaar</td><td>65% van de marktwaarde, tot € 750.000</td></tr>
-        <tr><td><b>Onderlinge Nederland</b> · ZilverHuis Hypotheek</td><td>Bijschrijven</td><td>72 jaar (68 bij één eigenaar)</td><td>60% van de marktwaarde, tot € 250.000</td></tr>
+        <tr><td><img class="lglogo" src="assets/logos/a-s-r.png" alt="" loading="lazy"><b>a.s.r.</b> · Levensrente hypotheek</td><td>Betalen</td><td>AOW-leeftijd</td><td>50% van de marktwaarde, tot € 500.000</td></tr>
+        <tr><td><img class="lglogo" src="assets/logos/munt-hypotheken.png" alt="" loading="lazy"><b>MUNT Hypotheken</b> · Levenslang Zeker Hypotheek</td><td>Betalen</td><td>AOW-leeftijd</td><td>70% van de marktwaarde (50% aflossingsvrij), tot € 1.350.000</td></tr>
+        <tr><td><img class="lglogo" src="assets/logos/vandaag-hypotheken.png" alt="" loading="lazy"><b>Vandaag Hypotheken</b> · Vandaag Hypotheek</td><td>Betalen</td><td>57 jaar</td><td>65% van de marktwaarde, tot € 750.000</td></tr>
+        <tr><td><img class="lglogo" src="assets/logos/onderlinge-nederland.png" alt="" loading="lazy"><b>Onderlinge Nederland</b> · ZilverHuis Hypotheek</td><td>Bijschrijven</td><td>72 jaar (68 bij één eigenaar)</td><td>60% van de marktwaarde, tot € 250.000</td></tr>
       </tbody>
     </table>
     </div>
@@ -3619,6 +3644,10 @@ select{max-width:100%}
 <img src="assets/blinqx-vh.png" alt="Blinqx Verzekering &amp; Hypotheek" class="blinqxlogo" width="488" height="84">
 </div>
 </div>
+<script>
+var LOGOS={"ABN AMRO": "assets/logos/abn-amro.png", "Florius": "assets/logos/florius.png", "MUNT Hypotheken": "assets/logos/munt-hypotheken.png", "Onderlinge Nederland": "assets/logos/onderlinge-nederland.png", "SocioHypotheek": "assets/logos/sociohypotheek.png", "Vandaag Hypotheken": "assets/logos/vandaag-hypotheken.png", "a.s.r.": "assets/logos/a-s-r.png", "bijBouwe": "assets/logos/bijbouwe.png", "ASN Bank": "assets/logos/asn-bank.png", "Allianz": "assets/logos/allianz.png", "Argenta": "assets/logos/argenta.png", "Attens": "assets/logos/attens.png", "Groene Hart": "assets/logos/groene-hart.png", "Handelsbanken": "assets/logos/handelsbanken.png", "HollandWoont": "assets/logos/hollandwoont.png", "ING": "assets/logos/ing.png", "Impact": "assets/logos/impact.png", "Knab": "assets/logos/knab.png", "Lloyds Bank": "assets/logos/lloyds-bank.png", "Lot Hypotheken": "assets/logos/lot-hypotheken.png", "Merius": "assets/logos/merius.png", "NIBC": "assets/logos/nibc.png", "Nationale-Nederlanden": "assets/logos/nationale-nederlanden.png", "Obvion": "assets/logos/obvion.png", "Orange Credit": "assets/logos/orange-credit.png", "Rabobank": "assets/logos/rabobank.png", "Robuust": "assets/logos/robuust.png", "Syntrus Achmea": "assets/logos/syntrus-achmea.png", "Triodos Bank": "assets/logos/triodos-bank.png", "Tulp Hypotheken": "assets/logos/tulp-hypotheken.png", "Venn": "assets/logos/venn.png", "Vista": "assets/logos/vista.png", "bunq": "assets/logos/bunq.png"};
+function lgImg(naam,cls){var u=LOGOS[naam];if(!u)return null;var i=document.createElement("img");i.src=u;i.alt=naam;i.loading="lazy";i.decoding="async";i.className="lglogo"+(cls?" "+cls:"");return i}
+</script>
 <script src="assets/embed.js"></script>
 </footer>
 <div id="vglbalk" hidden></div>
@@ -3658,7 +3687,7 @@ select{max-width:100%}
     if(!lijst.length){box.appendChild(el('div','leeg2',(PUB?'Geen hypotheek':'Geen propositie')+' voldoet aan deze combinatie van filters. Zet een optie weer aan.'));return}
     var NAAM={past:'Past op de klantgegevens',letop:'Past, met aandachtspunten',af:'Valt af op klantgegevens'};
     lijst.forEach(function(x){var p=x.p,u=x.u,f=p.facet||{};var r=el('div','rij '+p.cat+(p.status==='gestopt'?' uit':'')+(u?' t-'+u.status:''));
-      var c1=el('div');c1.appendChild(el('h3',null,p.aanbieder));c1.appendChild(el('div','sub',p.product));var pl=el('div','pillen');pl.appendChild(el('span','pil '+(p.status==='gestopt'?'gestopt':'actief'),p.status==='gestopt'?'Alleen voor bestaande klanten':(p.verwacht?'Nog niet verkrijgbaar':'Voor nieuwe en bestaande klanten')));pl.appendChild(el('span','grp '+p.cat,'Rente '+rentevorm(p).toLowerCase()));if(p.voorbehoud&&!p.verwacht)pl.appendChild(el('span','pil verifieren','Onder voorbehoud'));c1.appendChild(pl);if(p.gewijzigd)c1.appendChild(el('div','gewijzigd','Laatst aangepast: '+p.gewijzigd));if(u)c1.appendChild(el('div','uitslag '+u.status,NAAM[u.status]));r.appendChild(c1);
+      var c1=el('div');var lg1=lgImg(p.aanbieder,'lgkaart');if(lg1)c1.appendChild(lg1);c1.appendChild(el('h3',null,p.aanbieder));c1.appendChild(el('div','sub',p.product));var pl=el('div','pillen');pl.appendChild(el('span','pil '+(p.status==='gestopt'?'gestopt':'actief'),p.status==='gestopt'?'Alleen voor bestaande klanten':(p.verwacht?'Nog niet verkrijgbaar':'Voor nieuwe en bestaande klanten')));pl.appendChild(el('span','grp '+p.cat,'Rente '+rentevorm(p).toLowerCase()));if(p.voorbehoud&&!p.verwacht)pl.appendChild(el('span','pil verifieren','Onder voorbehoud'));c1.appendChild(pl);if(p.gewijzigd)c1.appendChild(el('div','gewijzigd','Laatst aangepast: '+p.gewijzigd));if(u)c1.appendChild(el('div','uitslag '+u.status,NAAM[u.status]));r.appendChild(c1);
       var c2=el('div','feiten');[['Min. leeftijd',p.minLeeftijd],['Bestaande hypotheek',p.rangToel],['Maximale hypotheek op basis van marktwaarde',p.maxLtv],['Max. hypotheekbedrag',p.maxBedrag],['Geld vrij',p.opname],['Rentevastperiode',p.rentevast],['Aflosvorm',p.aflosvorm],['Verhuisregeling',p.verhuis]].forEach(function(v){var d=el('div');d.appendChild(el('b',null,v[0]));d.appendChild(document.createTextNode(v[1]||''));c2.appendChild(d)});r.appendChild(c2);
       var c3=el('div','acties');if(p.status==='gestopt')c3.appendChild(el('div',null,p.gestoptSinds||'Niet meer verkrijgbaar'));if(p.website)c3.appendChild(link(p.website,'Website product'));if(p.websiteAdv)c3.appendChild(link(p.websiteAdv,'Website voor adviseurs'));if(p.tool)c3.appendChild(link(p.tool,'Rekentool consument'));if(p.toolAdv)c3.appendChild(link(p.toolAdv,'Rekentool adviseur'));var vl=el('label','vglkies'),vc=el('input');vc.type='checkbox';vc.checked=VGL.indexOf(p.id)>=0;vc.disabled=!vc.checked&&VGL.length>=3;if(vc.disabled){vl.classList.add('vol');vl.title='Maximaal drie tegelijk. Haal er eerst een weg.'}vc.onchange=function(){kies(p.id,vc.checked)};vl.appendChild(vc);vl.appendChild(document.createTextNode(' Vergelijk'));c3.appendChild(vl);r.appendChild(c3);
       if(u&&u.gv){var g=el('div','gv');g.appendChild(el('h4',null,'Geld vrij: berekening'));var tb=el('table');u.gv.forEach(function(x){var tr=el('tr',x[0]==='K'?'kop':'');if(x[0]==='K'){var c=el('td',null,x[1]);c.colSpan=2;c.style.fontWeight='700';c.style.textAlign='left';tr.appendChild(c)}else{tr.appendChild(el('td',null,x[0]));tr.appendChild(el('td',null,x[1]))}tb.appendChild(tr)});g.appendChild(tb);if(u.noot)g.appendChild(el('div','noot',u.noot));r.appendChild(g)}
@@ -3867,7 +3896,7 @@ select{max-width:100%}
     function kl(p,i){return 'g'+p.cat+((i>0&&ps[i-1].cat!==p.cat)?' eerste':'')+(p.status==='gestopt'?' uit':'')}
     var th=el('thead'),r1=el('tr');if(!smal)r1.appendChild(el('th','hoek','Kenmerk'));
     ps.forEach(function(p,i){var h=el('th','kol '+kl(p,i));h.scope='col';var bd=el('div','kolx');var x=el('button',null,'×');x.type='button';x.title='Uit de tabel halen';x.setAttribute('aria-label',p.aanbieder+' uit de tabel halen');x.onclick=function(){kies(p.id,false)};if(eigen){bd.appendChild(x);h.appendChild(bd)}
-      if(p.status==='gestopt')h.appendChild(el('div','uitkop','Niet meer verkrijgbaar'));else if(p.verwacht)h.appendChild(el('div','uitkop','Nog niet verkrijgbaar'));h.appendChild(el('div','kn',p.aanbieder));h.appendChild(el('div','kp',p.product));r1.appendChild(h)});
+      if(p.status==='gestopt')h.appendChild(el('div','uitkop','Niet meer verkrijgbaar'));else if(p.verwacht)h.appendChild(el('div','uitkop','Nog niet verkrijgbaar'));var lg2=lgImg(p.aanbieder,'lgkop');if(lg2){var lw=el('div','lgchip');lw.appendChild(lg2);h.appendChild(lw)}h.appendChild(el('div','kn',p.aanbieder));h.appendChild(el('div','kp',p.product));r1.appendChild(h)});
     th.appendChild(r1);tb.appendChild(th);
     function gelijk(k){if(n<2)return false;if(k==='_banken')return true;var v=ps.map(function(p){return k==='_rente'?renteTekst(p):String(p[k]==null?'':p[k]).trim()});return v.every(function(x){return x===v[0]})}
     var body=el('tbody'),getoond=0;
@@ -3911,7 +3940,7 @@ select{max-width:100%}
     var rijen=A.rijen.filter(function(r){return aflpast(r)});$('#aflaantal').textContent=rijen.length+' van '+A.rijen.length+' geldverstrekkers';
     if(!rijen.length){t.appendChild(el('div','leeg2','Geen geldverstrekker voldoet aan deze combinatie van filters. Zet een optie weer aan.'));return}
     var h=el('div','aflrij aflkopr');h.setAttribute('role','row');K.forEach(function(k){var c=el('div',null,k);c.setAttribute('role','columnheader');h.appendChild(c)});t.appendChild(h);
-    rijen.forEach(function(r){var d=el('div','aflrij');d.setAttribute('role','row');[r.naam].concat(r.cellen).forEach(function(v,i){var c=el('div',i===0?'aflnaam':null);c.setAttribute('role',i===0?'rowheader':'cell');c.setAttribute('data-l',K[i]);c.appendChild(el('span',null,v));if(i===0&&r.sub)c.appendChild(el('small',null,r.sub));d.appendChild(c)});
+    rijen.forEach(function(r){var d=el('div','aflrij');d.setAttribute('role','row');[r.naam].concat(r.cellen).forEach(function(v,i){var c=el('div',i===0?'aflnaam':null);c.setAttribute('role',i===0?'rowheader':'cell');c.setAttribute('data-l',K[i]);if(i===0){var lg3=lgImg(v,'lgafl');if(lg3)c.appendChild(lg3)}c.appendChild(el('span',null,v));if(i===0&&r.sub)c.appendChild(el('small',null,r.sub));d.appendChild(c)});
       var b=el('div','aflbron');b.setAttribute('role','cell');b.setAttribute('data-l',K[K.length-1]);var w=el('span');w.appendChild(el('span','aflctl',r.controle));(r.bronnen||[]).forEach(function(x,i){w.appendChild(document.createTextNode(i?'; ':' '));if(x.u)w.appendChild(link(x.u,x.t));else w.appendChild(document.createTextNode(x.t))});b.appendChild(w);d.appendChild(b);t.appendChild(d)})}
   function aflgrens(){var A=D.aflossingsvrij,sec=$('#aflgrens');if(!sec)return;sec.hidden=!A;if(!A)return;$('#aflkop').textContent=A.titel;$('#aflintro').textContent=A.intro;$('#aflnoot').textContent=A.noot||'';
     if(!AFS){AFS={};A.filters.forEach(function(f){AFS[f[0]]={}});$('#aflreset').onclick=function(){A.filters.forEach(function(f){AFS[f[0]]={}});aflfilters();afllijst()};$('#aflftoggle').onclick=function(){var o=$('#aflfacetten').classList.toggle('open');this.textContent=o?'Filters verbergen':'Filters tonen';this.setAttribute('aria-expanded',o?'true':'false')}}
