@@ -769,7 +769,9 @@ footer .foot-col a:hover{color:#FFCD00}
 .fkolom{align-self:auto}
 .facetten{position:static!important;top:auto!important;max-height:none!important;overflow:visible!important}
 @media(min-width:901px){
-.facetten{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));column-gap:28px;row-gap:0;padding:18px 22px!important}
+.facetten{display:none!important;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));column-gap:28px;row-gap:0;padding:18px 22px!important}
+.facetten.open{display:grid!important}
+#ftoggle,.ftoggle2{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;min-width:220px;min-height:44px;margin-bottom:14px;font-weight:700}
 .facetten .facet{border-top:0;border-bottom:1px solid var(--line-soft);padding:12px 0}
 .facetten .facet:first-child{padding-top:12px}
 .facetten>:not(.facet){grid-column:1/-1}
